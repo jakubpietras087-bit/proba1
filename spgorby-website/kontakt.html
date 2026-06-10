@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontakt z YourPC Gorzów – bezpłatna wycena strony WWW. Formularz kontaktowy, adres, dane firmy. Odpowiadamy w 24h.">
+  <title>Kontakt | Bezpłatna Wycena | YourPC Gorzów</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><div class="logo-icon">YP</div>YourPC</a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <nav class="nav">
+      <a href="index.html">Start</a>
+      <a href="uslugi.html">Usługi</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="cennik.html">Cennik</a>
+      <a href="o-nas.html">O nas</a>
+      <a href="kontakt.html" class="active">Kontakt</a>
+      <a href="kontakt.html" class="nav-cta">Bezpłatna wycena</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="section-label">Porozmawiajmy</span>
+    <h1>Bezpłatna Wycena Projektu</h1>
+    <p>Wypełnij formularz — odezwiemy się w ciągu 24 godzin. Bez zobowiązań, bez ukrytych kosztów. Pierwszy krok jest najłatwiejszy.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid-2" style="gap:48px;align-items:start">
+      <div>
+        <div class="urgency-bar" style="margin-bottom:32px">
+          <div><strong>⏱ Odpowiadamy w 24h</strong> — zazwyczaj szybciej</div>
+          <div class="scarcity-counter">Wolne terminy: <span class="scarcity-num">2</span></div>
+        </div>
+
+        <form class="form-section" data-form="kontakt" style="max-width:none">
+          <h3 style="margin-bottom:8px">Formularz kontaktowy</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:24px">Im więcej szczegółów podasz, tym dokładniejszą wycenę otrzymasz.</p>
+
+          <div class="form-row">
+            <div class="form-group form-field">
+              <label for="name">Imię i nazwisko *</label>
+              <input type="text" id="name" name="name" required placeholder="Jan Kowalski">
+            </div>
+            <div class="form-group form-field">
+              <label for="company">Nazwa firmy</label>
+              <input type="text" id="company" name="company" placeholder="Twoja Firma Sp. z o.o.">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group form-field">
+              <label for="email">Adres e-mail *</label>
+              <input type="email" id="email" name="email" required placeholder="jan@firma.pl">
+            </div>
+            <div class="form-group form-field">
+              <label for="phone">Telefon *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+48 000 000 000">
+            </div>
+          </div>
+
+          <div class="form-group form-field">
+            <label for="service">Czego potrzebujesz? *</label>
+            <select id="service" name="service" required>
+              <option value="">— Wybierz usługę —</option>
+              <option value="500zl">Strona WWW – pakiet 500 zł</option>
+              <option value="abonament">Strona w abonamencie (100 zł/mc)</option>
+              <option value="seo">Pozycjonowanie SEO</option>
+              <option value="ecommerce">Sklep internetowy</option>
+              <option value="hosting">Hosting / opieka techniczna</option>
+              <option value="inne">Inne / nie wiem — doradźcie mi</option>
+            </select>
+          </div>
+
+          <div class="form-group form-field">
+            <label for="message">Opisz swój projekt *</label>
+            <textarea id="message" name="message" required placeholder="Np. prowadzę warsztat samochodowy w Gorzowie, potrzebuję prostej strony z cennikiem i formularzem kontaktowym..."></textarea>
+          </div>
+
+          <div class="form-group form-field">
+            <label class="checkbox-group">
+              <input type="checkbox" name="rodo" required>
+              <span>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu odpowiedzi na zapytanie, zgodnie z <a href="polityka-prywatnosci.html">Polityką prywatności</a>. *</span>
+            </label>
+          </div>
+
+          <div class="form-group form-field">
+            <label class="checkbox-group">
+              <input type="checkbox" name="marketing">
+              <span>Wyrażam zgodę na kontakt marketingowy (opcjonalnie).</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%" data-scarcity-trigger>Wyślij zapytanie — bezpłatna wycena →</button>
+
+          <div class="form-success" style="margin-top:20px">
+            <strong>✓ Dziękujemy!</strong><br>
+            Twoje zapytanie zostało wysłane. Odezwiemy się w ciągu 24 godzin.
+          </div>
+        </form>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:24px">
+          <h3 style="margin-bottom:16px">Dane firmy</h3>
+          <ul style="list-style:none;color:var(--text-muted)">
+            <li style="margin-bottom:12px"><strong style="color:var(--text)">YourPC</strong><br>Krzysztof Kwiatkowski</li>
+            <li style="margin-bottom:12px">📍 ul. Ludwika Waryńskiego 11<br>66-400 Gorzów Wielkopolski</li>
+            <li style="margin-bottom:12px">📋 NIP: 5993145113</li>
+            <li style="margin-bottom:12px">📋 REGON: 367949435</li>
+            <li style="margin-bottom:12px">📅 Działalność od: 07.08.2017</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-bottom:24px">
+          <h3 style="margin-bottom:12px">Dlaczego warto napisać?</h3>
+          <ul style="color:var(--text-muted);margin-left:20px">
+            <li style="margin-bottom:8px">Bezpłatna konsultacja — zero zobowiązań</li>
+            <li style="margin-bottom:8px">Wycena w 24 godziny</li>
+            <li style="margin-bottom:8px">Lokalna agencja — znamy rynek Gorzowa</li>
+            <li style="margin-bottom:8px">Faktura VAT na każdą usługę</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom:12px">Obszar działania</h3>
+          <div class="regions" style="justify-content:flex-start">
+            <span class="region-tag">Gorzów Wlkp.</span>
+            <span class="region-tag">Kostrzyn</span>
+            <span class="region-tag">Witnica</span>
+            <span class="region-tag">Strzelce K.</span>
+            <span class="region-tag">Skwierzyna</span>
+            <span class="region-tag">Barlinek</span>
+            <span class="region-tag">Dębno</span>
+          </div>
+        </div>
+
+        <div class="loss-banner" style="margin-top:24px">
+          <strong>Pamiętaj:</strong> Każdy dzień bez strony to klienci, którzy trafiają do konkurencji. Pierwszy krok nic nie kosztuje.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><div class="logo-icon">YP</div>YourPC</a>
+        <p>Agencja interaktywna z Gorzowa Wlkp.</p>
+      </div>
+      <div><h4>Nawigacja</h4><ul>
+        <li><a href="uslugi.html">Usługi</a></li><li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="reklamacja.html">Reklamacja</a></li>
+      </ul></div>
+      <div><h4>Informacje</h4><ul>
+        <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+        <li><a href="regulamin.html">Regulamin</a></li>
+      </ul></div>
+      <div><h4>Kontakt</h4><ul>
+        <li>ul. Ludwika Waryńskiego 11</li><li>66-400 Gorzów Wlkp.</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 YourPC – Krzysztof Kwiatkowski.</span>
+      <span>NIP: 5993145113</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-cta">
+  <a href="kontakt.html" class="floating-btn chat" title="Bezpłatna wycena">💬</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

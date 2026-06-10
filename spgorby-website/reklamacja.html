@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formularz reklamacyjny YourPC Gorzów. Zgłoś reklamację usługi tworzenia stron WWW, SEO lub hostingu. Rozpatrujemy w ciągu 14 dni.">
+  <title>Formularz Reklamacyjny | YourPC Gorzów</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><div class="logo-icon">YP</div>YourPC</a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <nav class="nav">
+      <a href="index.html">Start</a>
+      <a href="uslugi.html">Usługi</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="cennik.html">Cennik</a>
+      <a href="o-nas.html">O nas</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html" class="nav-cta">Bezpłatna wycena</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="section-label">Obsługa klienta</span>
+    <h1>Formularz Reklamacyjny</h1>
+    <p>Nie jesteś zadowolony z usługi? Zgłoś reklamację — rozpatrzymy ją w ciągu 14 dni roboczych zgodnie z prawem konsumenckim.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid-2" style="gap:48px;align-items:start">
+      <div>
+        <form class="form-section" data-form="reklamacja" style="max-width:none">
+          <h3 style="margin-bottom:8px">Zgłoszenie reklamacyjne</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:24px">Wypełnij formularz dokładnie — przyspieszy to rozpatrzenie Twojej sprawy.</p>
+
+          <div class="form-row">
+            <div class="form-group form-field">
+              <label for="r-name">Imię i nazwisko *</label>
+              <input type="text" id="r-name" name="name" required>
+            </div>
+            <div class="form-group form-field">
+              <label for="r-email">Adres e-mail *</label>
+              <input type="email" id="r-email" name="email" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group form-field">
+              <label for="r-phone">Telefon kontaktowy *</label>
+              <input type="tel" id="r-phone" name="phone" required>
+            </div>
+            <div class="form-group form-field">
+              <label for="r-nip">NIP firmy (jeśli dotyczy)</label>
+              <input type="text" id="r-nip" name="nip" placeholder="0000000000">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group form-field">
+              <label for="r-order">Numer zamówienia / faktury</label>
+              <input type="text" id="r-order" name="order_number" placeholder="np. FV/2026/01/15">
+            </div>
+            <div class="form-group form-field">
+              <label for="r-date">Data zakupu usługi *</label>
+              <input type="date" id="r-date" name="purchase_date" required>
+            </div>
+          </div>
+
+          <div class="form-group form-field">
+            <label for="r-service">Rodzaj usługi *</label>
+            <select id="r-service" name="service" required>
+              <option value="">— Wybierz —</option>
+              <option value="strona-www">Tworzenie strony WWW</option>
+              <option value="abonament">Abonament (hosting + opieka)</option>
+              <option value="seo">Pozycjonowanie SEO</option>
+              <option value="ecommerce">Sklep internetowy</option>
+              <option value="hosting">Hosting / domena</option>
+              <option value="inne">Inna usługa</option>
+            </select>
+          </div>
+
+          <div class="form-group form-field">
+            <label for="r-type">Typ reklamacji *</label>
+            <select id="r-type" name="complaint_type" required>
+              <option value="">— Wybierz —</option>
+              <option value="jakosc">Niezgodność usługi z umową / opisem</option>
+              <option value="termin">Przekroczenie terminu realizacji</option>
+              <option value="funkcjonalnosc">Problem techniczny / brak funkcjonalności</option>
+              <option value="obsluga">Obsługa klienta</option>
+              <option value="faktura">Rozliczenia / faktura</option>
+              <option value="inne">Inne</option>
+            </select>
+          </div>
+
+          <div class="form-group form-field">
+            <label for="r-desc">Szczegółowy opis reklamacji *</label>
+            <textarea id="r-desc" name="description" required placeholder="Opisz problem jak najdokładniej: co zostało zamówione, czego oczekiwałeś, co otrzymałeś, kiedy wystąpił problem..."></textarea>
+          </div>
+
+          <div class="form-group form-field">
+            <label for="r-expect">Oczekiwane rozwiązanie *</label>
+            <select id="r-expect" name="expected_solution" required>
+              <option value="">— Wybierz —</option>
+              <option value="naprawa">Naprawa / poprawa usługi</option>
+              <option value="uzupelnienie">Uzupełnienie brakujących elementów</option>
+              <option value="obnizka">Obniżenie ceny / rabat</option>
+              <option value="zwrot">Zwrot środków</option>
+              <option value="inne">Inne (opisz w polu poniżej)</option>
+            </select>
+          </div>
+
+          <div class="form-group form-field">
+            <label for="r-expect-desc">Dodatkowe uwagi do oczekiwanego rozwiązania</label>
+            <textarea id="r-expect-desc" name="expected_solution_desc" placeholder="Opcjonalnie — doprecyzuj swoje oczekiwania"></textarea>
+          </div>
+
+          <div class="form-group form-field">
+            <label class="checkbox-group">
+              <input type="checkbox" name="rodo" required>
+              <span>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rozpatrzenia reklamacji, zgodnie z <a href="polityka-prywatnosci.html">Polityką prywatności</a> i art. 6 ust. 1 lit. c RODO. *</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Wyślij reklamację</button>
+
+          <div class="form-success" style="margin-top:20px">
+            <strong>✓ Reklamacja została zgłoszona</strong><br>
+            Potwierdzenie otrzymasz na podany adres e-mail. Rozpatrzymy sprawę w ciągu 14 dni roboczych i poinformujemy Cię o wyniku.
+          </div>
+        </form>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:24px">
+          <h3 style="margin-bottom:16px">Procedura reklamacyjna</h3>
+          <ol style="color:var(--text-muted);margin-left:20px">
+            <li style="margin-bottom:12px">Wypełnij i wyślij formularz reklamacyjny</li>
+            <li style="margin-bottom:12px">Otrzymasz potwierdzenie na e-mail w ciągu 24h</li>
+            <li style="margin-bottom:12px">Rozpatrzymy reklamację w ciągu <strong style="color:var(--text)">14 dni roboczych</strong></li>
+            <li style="margin-bottom:12px">Poinformujemy Cię o wyniku i proponowanym rozwiązaniu</li>
+            <li style="margin-bottom:12px">W razie braku zadowolenia — możesz skorzystać z mediacji lub sądu</li>
+          </ol>
+        </div>
+
+        <div class="card" style="margin-bottom:24px">
+          <h3 style="margin-bottom:12px">Dane sprzedawcy</h3>
+          <ul style="list-style:none;color:var(--text-muted)">
+            <li style="margin-bottom:8px"><strong style="color:var(--text)">YourPC</strong> – Krzysztof Kwiatkowski</li>
+            <li style="margin-bottom:8px">ul. Ludwika Waryńskiego 11</li>
+            <li style="margin-bottom:8px">66-400 Gorzów Wielkopolski</li>
+            <li style="margin-bottom:8px">NIP: 5993145113</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-bottom:24px">
+          <h3 style="margin-bottom:12px">Reklamacja pisemna (alternatywa)</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7">Możesz też wysłać reklamację pisemnie na adres siedziby firmy. Pismo powinno zawierać: dane kontaktowe, opis problemu, datę zakupu, numer faktury i oczekiwane rozwiązanie.</p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom:12px">Pozasądowe rozwiązywanie sporów</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7">Konsument ma prawo skorzystać z pozasądowych sposobów rozpatrywania reklamacji, m.in. poprzez Wojewódzki Inspektorat Inspekcji Handlowej lub platformę ODR: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><div class="logo-icon">YP</div>YourPC</a>
+        <p>Agencja interaktywna z Gorzowa Wlkp.</p>
+      </div>
+      <div><h4>Nawigacja</h4><ul>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="reklamacja.html">Reklamacja</a></li>
+      </ul></div>
+      <div><h4>Informacje</h4><ul>
+        <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+        <li><a href="regulamin.html">Regulamin</a></li>
+      </ul></div>
+      <div><h4>Kontakt</h4><ul>
+        <li>ul. Ludwika Waryńskiego 11</li><li>66-400 Gorzów Wlkp.</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 YourPC – Krzysztof Kwiatkowski.</span>
+      <span>NIP: 5993145113</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
